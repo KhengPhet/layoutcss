@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout Calculator</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .contianer{
+            width: 500px;
+            height: 700px;
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            flex-direction: column;
+        }
+        .result{
+            width: 90%;
+            height: 100px;
+            background-color: blue;
+            margin: 20px 20px 10px;
+            border-radius: 10px;
+            overflow: hidden;
+            padding: 10px;
+        }
+        .result > .box{
+            width: 100%;
+            height: 100%;
+            
+        }
+        .result > .box > input{
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+            font-size: 50px;
+        }
+        .button{
+            width: 90%;
+            height: 580px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px 20px 10px;
+            font-size: 50px;
+            color:  wheat;
+        }
+        .button > .row1{
+            width: 100%;
+            height: 20%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 5px;
+        }
+        .button > .row1 > .btn_row1{
+            width: 24%;
+            height: 100%;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: blue;
+        }
+        .button > .row2{
+            width: 100%;
+            height: 20%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 5px;
+        }
+        .button > .row2 > .btn_row1{
+            width: 24%;
+            height: 100%;
+            background-color: blue;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .button > .row3{
+            width: 100%;
+            height: 20%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 5px;
+        }
+        .button > .row3 > .btn_row1{
+            width: 24%;
+            height: 100%;
+            background-color: blue;
+            border-radius: 5px;
+        }
+        .button > .row4{
+            width: 100%;
+            height: 20%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 5px;
+        }
+        .button > .row4 > .btn_row1{
+            width: 24%;
+            height: 100%;
+            background-color: blue;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .button > .row5{
+            width: 100%;
+            height: 20%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 5px;
+        }
+        .button > .row5 > .btn_row1{
+            width: 24%;
+            height: 100%;
+            background-color: blue;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="contianer">
+        <!-- result -->
+         <div class="result">
+            <div class="box">
+                <input type="text">
+            </div>
+         </div>
+
+         <!-- button -->
+          <div class="button">
+            <div class="row1">
+                <div class="btn_row1">%</div>
+                <div class="btn_row1">CE</div>
+                <div class="btn_row1">C</div>
+                <div class="btn_row1">del</div>
+            </div>
+            <div class="row2">
+                <div class="btn_row1">7</div>
+                <div class="btn_row1">8</div>
+                <div class="btn_row1">9</div>
+                <div class="btn_row1">/</div>
+            </div>
+            <div class="row2">
+                <div class="btn_row1">4</div>
+                <div class="btn_row1">5</div>
+                <div class="btn_row1">6</div>
+                <div class="btn_row1">*</div>
+            </div>
+            <div class="row4">
+                <div class="btn_row1">1</div>
+                <div class="btn_row1">2</div>
+                <div class="btn_row1">3</div>
+                <div class="btn_row1">-</div>
+            </div>
+            <div class="row5">
+                <div class="btn_row1">0</div>
+                <div class="btn_row1">.</div>
+                <div class="btn_row1">=</div>
+                <div class="btn_row1">+</div>
+            </div>
+          </div>
+    </div>
+</body>
+</html>
