@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    /* background-color: pink; */
+}
+.header{
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    background-image: url('https://business-cambodia.com/cms/assets/280799a9-c16b-4bb5-8b54-2bb7e0a557b3?format=webp');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+    /* opacity: 50%; */
+}
+
+/* navbar */
+.navbar{
+    width: 100%;
+    height: 70px;
+    /* background-color: aqua; */
+    display: flex;
+}
+
+.navbar >.logo{
+    height: 100%;
+    width: 20%;
+    /* background-color: rgb(13, 255, 0); */
+}
+ 
+.navbar > .logo > .img1{
+    width: 40%;
+    height: 100%;
+    object-fit: cover;
+    margin-left: 50px;
+}
+
+.navbar > .menu{
+    width: 75%;
+    height: 100%;
+    /* background-color: rgb(253, 0, 0); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar > .menu > ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.navbar > .menu > ul > li{
+    font-size: 17px;
+    font-family: "Battambang", system-ui;
+    font-weight: 500;
+}
+/* .navbar > .menu > ul > li:hover{
+    color: red;
+} */
+
+/* .navbar > .menu > ul > li:nth-child(2){
+    color: blue;
+} */
+
+.navbar > .menu > ul > li:first-child{
+    color: blue;
+}
+
+.navbar > .icon{
+    width: 10%;
+    height: 100%;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.navbar > .icon > i{
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+/* body */
+
+.box1{
+    width: 100%;
+    height: 370px;
+    /* background-color: red; */
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cart_title{
+    width: 24%;
+    height: 100%;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+.cart_title > h1{
+    margin-left: 30px;
+    font-size: 30px;
+}
+
+.cart_title > hr{
+    margin:20px 0 20px 30px;
+}
+
+.cart_title > button {
+    width: 150px;
+    height: 50px;
+    margin-left: 30px;
+    font-size: 15px;
+
+}
+.cart_info1{
+    width: 24%;
+    height: 100%;
+    /* background-color: pink; */
+    cursor: pointer;
+}
+.cart_info1 > .cart {
+    width: 100%;
+    height: 100%;
+    /* background-color: red; */
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid black;
+}
+.cart_info1 > .cart > .h_cart{
+    width: 100%;
+    height: 50%;
+    /* background-color: orange; */
+    display: block;
+    overflow: hidden;
+}
+.cart_info1 > .cart > .h_cart >.image_cart{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease ;
+}
+.cart_info1 > .cart > .h_cart >.image_cart:hover{
+    width: 110%;
+    height: 110%;
+}
+.cart_info1 > .cart > .f_cart{
+    width: 100%;
+    height: 50%;
+}
+.cart_info1 > .cart > .f_cart > .title{
+    width: 120px;
+    height: 25px;
+    background-color: rgb(255, 255, 255);
+    font-size: 15px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0 10px 10px;
+}
+.cart_info1 > .cart > .f_cart > .title > h2{
+    font-size: 13px;
+}
+.cart_info1 > .cart > .f_cart > .dis{
+    margin: 10px 10px ;
+}
+.cart_info1 > .cart > .f_cart > .dis > p{
+
+}
+.cart_info1 > .cart > .f_cart > .info_c{
+    width: 100%;
+    margin: 20px;
+    display: flex;
+    gap: 15px;
+}
+.cart_info1 > .cart > .f_cart > .info_c > .image_c{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.cart_info1 > .cart > .f_cart > .info_c > .image_c > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

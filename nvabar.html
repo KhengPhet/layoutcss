@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style/page.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 100%;
+            height: 80px;
+            background: rgb(0, 255, 60);
+        }
+
+        nav {
+            width: 90%;
+            height: 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: auto;
+        }
+
+        .logo {
+            width: 200px;
+            height: 100%;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        #menu {
+            display: none;
+        }
+
+        .menu-btn {
+            font-size: 20px;
+            display: none;
+        }
+
+        @media (max-width:1023px) {
+
+            nav {
+                width: 100%;
+            }
+
+            ul {
+                position: fixed;
+                top: -100%;
+                left: 0;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: rgb(21, 255, 0);
+                padding-top: 40px;
+                gap: 30px;
+                transition: .5s;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .menu-btn {
+                display: block;
+                order: 3;
+                margin-right: 20px;
+            }
+
+            #menu:checked~ul {
+                top: 80px;
+            }
+
+            .box1 {
+                width: 100%;
+                height: 600px;
+                display: flex;
+                justify-content: space-between;
+                flex-direction: column;
+                padding: 20px;
+                gap: 20px;
+            }
+
+            .cart_title {
+                width: 100%;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: start;
+                flex-direction: column;
+            }
+
+            .cart_title>h1 {
+                margin-left: 30px;
+                font-size: 20px;
+            }
+
+            .cart_title>hr {
+                margin: 20px 0 20px 30px;
+            }
+
+            .cart_title>button {
+                width: 100px;
+                height: 30px;
+                margin-left: 30px;
+                font-size: 15px;
+
+            }
+
+            .cart_info1 {
+                width: 100%;
+                height: 100%;
+                /* background-color: pink; */
+                cursor: pointer;
+            }
+
+            .cart_info1>.cart {
+                width: 100%;
+                height: 100%;
+                border-radius: 10px;
+                overflow: hidden;
+                border: 2px solid black;
+            }
+
+            .cart_info1>.cart>.h_cart {
+                width: 100%;
+                height: 50%;
+                display: block;
+                overflow: hidden;
+            }
+
+            .cart_info1>.cart>.h_cart>.image_cart {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: 0.5s ease;
+            }
+
+            .cart_info1>.cart>.h_cart>.image_cart:hover {
+                width: 110%;
+                height: 110%;
+            }
+
+            .cart_info1>.cart>.f_cart {
+                width: 100%;
+                height: 50%;
+            }
+
+            .cart_info1>.cart>.f_cart>.title {
+                width: 120px;
+                height: 25px;
+                background-color: rgb(255, 255, 255);
+                font-size: 15px;
+                border-radius: 5px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: 10px 0 10px 10px;
+            }
+
+            .cart_info1>.cart>.f_cart>.title>h2 {
+                font-size: 13px;
+            }
+
+            .cart_info1>.cart>.f_cart>.dis {
+                margin: 10px 10px;
+            }
+
+            .cart_info1>.cart>.f_cart>.dis>p {}
+
+            .cart_info1>.cart>.f_cart>.info_c {
+                width: 100%;
+                margin: 20px;
+                display: flex;
+                gap: 15px;
+            }
+
+            .cart_info1>.cart>.f_cart>.info_c>.image_c {
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                overflow: hidden;
+            }
+
+            .cart_info1>.cart>.f_cart>.info_c>.image_c>img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="mobile">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="https://business-cambodia.com/static/BC.png" alt="">
+            </div>
+            <!-- Checkbox -->
+            <input type="checkbox" id="menu">
+            <label for="menu" class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <ul>
+                <li>ព័ត៌មានថ្មីៗ</li>
+                <li>ចាប់ផ្តើមអាជីវកម្ម</li>
+                <li>អចលនទ្រព្យ</li>
+                <li>ភាពជាអ្នកដឹកនាំ</li>
+                <li>ហិរញ្ញវត្ថុ</li>
+                <li>មុខរបរកសិកម្ម</li>
+                <li>PR</li>
+                <li>អំពីយើង</li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- cart -->
+    <div class="box1">
+        <div class="cart_title">
+            <h1>អត្ថបទពេញនិយមប្រចាំខែ</h1>
+            <hr width="50px" size="5px" color="black">
+            <button>មើលបន្ថែម</button>
+        </div>
+        <!-- cart 1 -->
+        <div class="cart_info1">
+            <div class="cart">
+                <div class="h_cart">
+                    <img class="image_cart"
+                        src="https://business-cambodia.com/cms/assets/3130fa3f-09ff-4ccd-be88-7fafb0728417?format=webp"
+                        alt="">
+                </div>
+                <div class="f_cart">
+                    <div class="title">
+                        <h2>#ភាពជាអ្នកដឹកនាំ</h2>
+                    </div>
+                    <div class="dis">
+                        <p>ដំណឹង! អ្នកមានលុយ ក្នុងគ្រឹះស្ថានទូទាត់ប្រាក់ ១នេះ ត្រូវប្រញាប់ដាក់ពាក្យទាមទារសំណងបើ...
+                        </p>
+                    </div>
+                    <div class="info_c">
+                        <div class="image_c">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanlasPgQjfGGU6anray6qKVVH-ZlTqmuTHw&s"
+                                alt="">
+                        </div>
+                        <div class="views">
+                            <p>Kan Dara</p>
+                            <p>MAY 7 2026</p>
+                            <p>47.8 K views</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- cart 2 -->
+        <div class="cart_info1">
+            <div class="cart">
+                <div class="h_cart">
+                    <img class="image_cart"
+                        src="https://business-cambodia.com/cms/assets/3130fa3f-09ff-4ccd-be88-7fafb0728417?format=webp"
+                        alt="">
+                </div>
+                <div class="f_cart">
+                    <div class="title">
+                        <h2>#ភាពជាអ្នកដឹកនាំ</h2>
+                    </div>
+                    <div class="dis">
+                        <p>ដំណឹង! អ្នកមានលុយ ក្នុងគ្រឹះស្ថានទូទាត់ប្រាក់ ១នេះ ត្រូវប្រញាប់ដាក់ពាក្យទាមទារសំណងបើ...
+                        </p>
+                    </div>
+                    <div class="info_c">
+                        <div class="image_c">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanlasPgQjfGGU6anray6qKVVH-ZlTqmuTHw&s"
+                                alt="">
+                        </div>
+                        <div class="views">
+                            <p>Kan Dara</p>
+                            <p>MAY 7 2026</p>
+                            <p>47.8 K views</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- cart 3 -->
+        <div class="cart_info1">
+            <div class="cart">
+                <div class="h_cart">
+                    <img class="image_cart"
+                        src="https://business-cambodia.com/cms/assets/3130fa3f-09ff-4ccd-be88-7fafb0728417?format=webp"
+                        alt="">
+                </div>
+                <div class="f_cart">
+                    <div class="title">
+                        <h2>#ភាពជាអ្នកដឹកនាំ</h2>
+                    </div>
+                    <div class="dis">
+                        <p>ដំណឹង! អ្នកមានលុយ ក្នុងគ្រឹះស្ថានទូទាត់ប្រាក់ ១នេះ ត្រូវប្រញាប់ដាក់ពាក្យទាមទារសំណងបើ...
+                        </p>
+                    </div>
+                    <div class="info_c">
+                        <div class="image_c">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanlasPgQjfGGU6anray6qKVVH-ZlTqmuTHw&s"
+                                alt="">
+                        </div>
+                        <div class="views">
+                            <p>Kan Dara</p>
+                            <p>MAY 7 2026</p>
+                            <p>47.8 K views</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

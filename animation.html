@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .box {
+            width: 1000px;
+            height: 500px;
+            overflow: hidden;
+            margin: auto;
+            position: relative;
+        }
+
+        .image {
+            width: 400%;
+            height: 100%;
+            display: flex;
+            animation: slide 10s infinite;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .nots {
+            position: absolute;
+            bottom: 10px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .nots> span {
+            width: 200px;
+            height: 5px;
+            background-color: rgb(0, 17, 255);
+            display: inline-block;
+        }
+
+        @keyframes slide {
+
+            0%,
+            20% {
+                transform: translateX(0);
+            }
+
+            25%,
+            45% {
+                transform: translateX(-1200px);
+            }
+
+            50%,
+            70% {
+                transform: translateX(-2400px);
+            }
+
+            75%,
+            100% {
+                transform: translateX(-3600px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="slide">
+            <div class="image">
+                <img src="https://business-cambodia.com/cms/assets/0a97be3d-a31b-4ac1-a6ea-c3e0dc809521?format=webp"
+                    alt="">
+                <img src="https://business-cambodia.com/cms/assets/128dcd16-45b2-4f2d-a542-3646eb2801d9?format=webp"
+                    alt="">
+                <img src="https://business-cambodia.com/cms/assets/1b4ede10-c8d6-4068-8c9f-abcccbff21d7?format=webp"
+                    alt="">
+                <img src="https://business-cambodia.com/cms/assets/0a97be3d-a31b-4ac1-a6ea-c3e0dc809521?format=webp"
+                    alt="">
+            </div>
+        </div>
+        <div class="nots">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</body>
+
+</html>
